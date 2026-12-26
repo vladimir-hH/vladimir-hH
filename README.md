@@ -26,5 +26,5 @@ Coming soon.
 ## Contact
 
 - GitHub: [@vladimir-hH](https://github.com/vladimir-hH)
-<!-- - Telegram: [@USERNAME](https://t.me/vpLmfq) -->
-<!-- - Email: vladimirpoliakov23@gmail.com -->
+- Telegram: [@USERNAME](https://t.me/vpLmfq) -->
+- Email: vladimirpoliakov23@gmail.com -->
