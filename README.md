@@ -1,7 +1,7 @@
 # Hi, I'm Vladimir 
 
-**Junior Data Analyst**
-**Junior+ Marketing Analyst**
+- **Junior Data Analyst**
+- **Junior+ Marketing Analyst**
 
 I turn raw data into clear answers and readable dashboards.
 
